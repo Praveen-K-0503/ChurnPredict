@@ -250,6 +250,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **ChurnGuard - Predict. Prevent. Profit. 🛡️**
 
-Built with ❤️ for enterprise telecom analytics
-
 *Powered by Hugging Face AI and Advanced ML*
